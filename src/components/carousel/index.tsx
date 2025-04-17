@@ -1,0 +1,95 @@
+import React, { useRef, useState } from "react";
+import { gsap } from "gsap";
+import Icons from "@/components/icon";
+import Typography from "../typography";
+
+export type member = {
+    name: string;
+    experience: string;
+    image: string;
+    position: string;
+};
+
+interface CarouselProps {
+    items: member[];
+}
+
+const Carousel: React.FC<CarouselProps> = ({ items }) => {
+    const [currentIndex, setCurrentIndex] = useState(0);
+    const sliderRef = useRef<HTMLDivElement>(null);
+
+    const visibleCount = 1;
+    const totalItems = items.length;
+
+    const handleNext = () => {
+        if (currentIndex < totalItems - visibleCount) {
+            const newIndex = currentIndex + 1;
+            setCurrentIndex(newIndex);
+            slideTo(newIndex);
+        }
+    };
+
+    const handlePrev = () => {
+        if (currentIndex > 0) {
+            const newIndex = currentIndex - 1;
+            setCurrentIndex(newIndex);
+            slideTo(newIndex);
+        }
+    };
+
+    const slideTo = (index: number) => {
+        const xOffset = -index * 310 - index * 24;
+        gsap.to(sliderRef.current, {
+            x: xOffset,
+            duration: 0.5,
+            ease: "power2.out",
+        });
+    };
+
+    return (
+        <div>
+            <div className="relative overflow-hidden w-full">
+                <div ref={sliderRef} className="flex gap-[24px] w-max">
+                    {items.map((member, index) => (
+                        <div
+                            key={`member_${index}`}
+                            className="flex flex-col items-start gap-[12px] w-[310px] flex-shrink-0"
+                        >
+                            <div className="relative bg-[#EEE] dark:bg-[#1D1D1D] rounded-[12px]">
+                                <div className="absolute left-3 top-3 flex items-center gap-[4px] bg-gradient-to-r from-blue-500 to-purple-500 text-white text-[12px] px-[10px] py-[6px] rounded-full">
+                                    <Icons name="starsSparkle" className="w-3" /> {member.position}
+                                </div>
+                                <img src={member.image} alt={`member_${index}`} />
+                            </div>
+                            <div>
+                                <Typography size={20} weight={700}>
+                                    {member.name}
+                                </Typography>
+                                <Typography weight={500}>{member.experience}</Typography>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+
+            <div className="mt-[80px] w-full flex items-center justify-center gap-[24px]">
+                <button
+                    onClick={handlePrev}
+                    disabled={currentIndex === 0}
+                    className="transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff] disabled:opacity-30"
+                >
+                    <Icons name="arrowLeft" />
+                </button>
+                <button
+                    onClick={handleNext}
+                    disabled={currentIndex === totalItems - visibleCount}
+                    className="transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff] disabled:opacity-30"
+                >
+                    <Icons name="arrowRight" />
+                </button>
+            </div>
+        </div>
+    );
+};
+
+export default Carousel;

@@ -1,0 +1,120 @@
+import { useRef, useEffect } from "react";
+import gsap from "gsap";
+import { useTheme } from "@/context/ThemeProvider";
+
+import Icons from "@/components/icon";
+import Tag from "@/components/Tag";
+import Typography from "@/components/typography";
+
+import Services1 from '@/assets/images/service-1.png';
+import Services2 from '@/assets/images/service-2.png';
+import Services3 from '@/assets/images/service-3.png';
+
+
+export default function Services() {
+    const { theme } = useTheme();
+    const cardsRef = useRef<HTMLDivElement[]>([]);
+
+    const services = [
+        {
+            title: "SEO & Content Marketing",
+            image: Services1,
+            desc: "Boost visibility and engagement with powerful SEO strategies and compelling content that drive traffic, enhance rankings, and maximize conversions.",
+        },
+        {
+            title: "Pay-Per-Click (PPC) Advertising",
+            image: Services2,
+            desc: "Boost visibility and engagement with powerful SEO strategies and compelling content that drive traffic, enhance rankings, and maximize conversions.",
+        },
+        {
+            title: "Social Media Management",
+            image: Services3,
+            desc: "Boost visibility and engagement with powerful SEO strategies and compelling content that drive traffic, enhance rankings, and maximize conversions.",
+        },
+    ];
+
+    useEffect(() => {
+        cardsRef.current.forEach((card) => {
+            if (!card) return;
+
+            card.addEventListener("mouseenter", () => {
+                gsap.to(card, {
+                    backgroundColor: theme === "light" ? "#1D1D1D" : "#393939",
+                    padding: "24px 32px",
+                    borderRadius: "12px",
+                    duration: 0.5,
+                    ease: "power2.out",
+                });
+            });
+
+            card.addEventListener("mouseleave", () => {
+                gsap.to(card, {
+                    backgroundColor: "transparent",
+                    padding: "0px",
+                    borderRadius: "12px",
+                    duration: 0.5,
+                    ease: "power2.out",
+                });
+            });
+        });
+    }, [theme]);
+    return (
+        <div className="bg-white dark:bg-[#070707] py-[80px] px-[12px] w-full">
+            <div className="bg-[#070707] dark:bg-[#1D1D1D] rounded-[20px] p-[60px]">
+                <div className="w-full flex justify-between items-end self-stretch">
+                    <div className="flex flex-col items-start gap-[24px]">
+                        <Tag color="#fff">Our Services</Tag>
+                        <Typography as="div" size={48} weight={700} lineHeight={56} color="#fff">
+                            Digital Solutions for <br />
+                            Business Growth
+                        </Typography>
+                    </div>
+                    <div className="flex flex-col items-start gap-[14px] w-[35%]">
+                        <Typography size={14} noDarkMode color="#fff">
+                            From branding to performance marketing, we deliver data-driven solutions that drive engagement, boost conversions, and accelerate growth.
+                        </Typography>
+                        <div className="flex gap-[8px] cursor-pointer">
+                            <Typography size={16} weight={500} noDarkMode color="#fff">SEE MORE</Typography>
+                            <Icons name="arrowRight" className="w-5" color="#fff" />
+                        </div>
+                    </div>
+                </div>
+                <div className="flex flex-col items-start gap-[51px] mt-[64px]">
+                    {services.map((service, idx) => (
+                        <div
+                            key={idx}
+                            ref={(el) => {
+                                if (el) cardsRef.current[idx] = el;
+                            }}
+                            className="flex items-center justify-between w-full"
+                            style={{ padding: 0, backgroundColor: "transparent", borderRadius: "12px" }}
+                        >
+                            <Typography
+                                as="div"
+                                size={32}
+                                weight={600}
+                                lineHeight={40}
+                                noDarkMode
+                                color="#fff"
+                                className="w-[25%]"
+                            >
+                                {service.title}
+                            </Typography>
+                            <img src={service.image} alt={service.title} className="w-[20rem] rounded-[20px]" />
+                            <Typography
+                                as="div"
+                                size={14}
+                                lineHeight={20}
+                                noDarkMode
+                                color="#fff"
+                                className="w-[30%]"
+                            >
+                                {service.desc}
+                            </Typography>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </div>
+    )
+}
