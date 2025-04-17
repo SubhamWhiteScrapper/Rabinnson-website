@@ -11,7 +11,7 @@ import IcCash from '@/assets/icons/cash.svg?react';
 import IcTarget from '@/assets/icons/target.svg?react';
 import IcCaretUp from '@/assets/icons/caretUp.svg?react';
 import IcCaretDown from '@/assets/icons/caretDown.svg?react';
-import IcCopyRight from '@/assets/icons/copyright.svg?react';
+import IcCopyRight from '@/assets/icons/copyRight.svg?react';
 import IcTrendsBlue from '@/assets/icons/trendsBlue.svg?react';
 import IcRocketBlue from '@/assets/icons/rocketBlue.svg?react';
 import IcTargetBlue from '@/assets/icons/targetBlue.svg?react';
