@@ -1,18 +1,26 @@
-import { PropsWithChildren } from 'react';
+import React, { PropsWithChildren, useState } from 'react';
 
 // CUSTOM COMPONENTS
 import Header from './Header';
 import Footer from './Footer';
 import ScrollToTop from '@/utils/ScrollToTop';
+const MobileNavigation = React.lazy(() => import('./MobileNavigation'));
 
 export default function RootLayout({ children }: PropsWithChildren) {
+    const [openMobileNav, setOpenMobileNav] = useState(false);
+
+    const handleOpenMobileNav = () => {
+        setOpenMobileNav(!openMobileNav);
+    }
     return (
         <div>
             {/* HEADER SECTION */}
-            <Header />
-            
+            <Header mobileOpen={openMobileNav} onOpenMobileNav={handleOpenMobileNav} />
+
+            <MobileNavigation open={openMobileNav} />
+
             <ScrollToTop />
-            
+
             {/* MAIN CONTENT RENDER SECTION */}
             {children}
 

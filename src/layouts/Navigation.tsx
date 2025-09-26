@@ -10,13 +10,13 @@ const navItems = [
 
 export default function Navigation() {
     return (
-        <nav className="space-x-[40px] flex">
+        <nav className="space-x-[40px] hidden lg:flex">
             {navItems.map((item, index) => (
                 <NavLink
                     key={index}
                     to={item.path}
                     className={({ isActive }) =>
-                        `cursor-pointer text-[16px] ${isActive ? 'font-bold' : 'font-regular'} ${isActive ? 'text-white' : 'text-[#8D8D8D]'}`
+                        `cursor-pointer text-[16px] ${isActive ? 'font-bold' : 'font-regular'} ${isActive ? 'text-white' : 'text-[#8D8D8D]'} hover:text-white hover:font-bold`
                     }
                 >
                     {item.name}

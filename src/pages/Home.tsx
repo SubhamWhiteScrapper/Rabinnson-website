@@ -22,7 +22,7 @@ export default function Home() {
 
       <Hero />
 
-      <AboutUs />
+      {/* <AboutUs />
 
       <LatestProject />
 
@@ -34,7 +34,7 @@ export default function Home() {
 
       <Faq />
 
-      <Testimonials />
+      <Testimonials /> */}
     </div>
   )
 }

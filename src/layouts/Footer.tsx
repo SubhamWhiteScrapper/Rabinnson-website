@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom";
 import Image from "@/components/image";
 import Button from "@/components/button";
 
@@ -9,16 +10,16 @@ import Icons from "@/components/icon";
 
 export default function Footer() {
   return (
-    <div className="relative overflow-hidden">
-      <div className="absolute w-full bg-[#070707] z-10">
-        <div className='absolute right-[-15%] bg-[#873AE3] blur-[96px] w-[1242px] h-[262px] rounded-[1242px] rotate-[170.318deg]' />
-        <div className='absolute bg-[#1146F2] blur-[96px] w-[1475px] h-[308px] rounded-[1475px] rotate-[170.318deg]' />
-        <div className='ml-[-20%] mt-[-15%] bg-[#fff] dark:bg-[#070707] blur-[74px] w-[3459px] h-[448px] rounded-[448px] rotate-[177.318deg]' />
+    <div className="relative overflow-hidden bg-[#070707]">
+      <div className="absolute w-full z-0">
+        <div className='absolute right-[-90%] mt-[-15%] md:mt-[20%] lg:mt-[-3%] md:right-[-15%] bg-[#873AE3] blur-[45px] lg:blur-[96px] w-[570.659px] lg:w-[1242px] h-[120.38px] lg:h-[262px] rounded-[570.659px] lg:rounded-[1242px] rotate-[170.318deg]' />
+        <div className='absolute left-[-50%] md:left-[-10%] lg:left-10 mt-[-15%] lg:mt-[-3%] bg-[#1146F2] blur-[45px] md:blur-[96px] w-[678.357px] md:w-[1475px] h-[141.516px] md:h-[308px] rounded-[678.357px] md:rounded-[1475px] rotate-[170.318deg]' />
+        <div className='ml-[-20%] mt-[-35%] md:mt-[-40%] lg:mt-[-17%] bg-[#fff] dark:bg-[#070707] blur-[35px] md:blur-[74px] w-[1589.28px] md:w-[3459px] h-[202.956px] md:h-[448px] rounded-[1589.28px] md:rounded-[448px] rotate-[177.318deg]' />
       </div>
-      <div className="px-[72px] pb-[72px] pt-[450px] bg-[#070707] z-20">
-        <div className="flex items-end justify-between w-full pr-[80px]">
-          <div className="flex flex-col gap-[16px] w-[60%]">
-            <div className="text-[#fff] text-[40px] font-semibold leading-[48px]">
+      <div className="relative px-[16px] pb-[32px] pt-[120px] md:pt-[240px] md:px-[72px] md:pb-[72px] lg:pt-[450px] z-10">
+        <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between w-full md:pr-[80px] gap-[32px] md:gap-auto">
+          <div className="flex flex-col gap-[16px] w-full lg:w-[60%]">
+            <div className="text-[#fff] text-[32px] md:text-[40px] font-semibold leading-[41px] md:leading-[48px]">
               Drive Quality Leads, Maximize Growth, Convert More Customers!
             </div>
             <div className="text-[#fff] text-[14px]">
@@ -27,8 +28,8 @@ export default function Footer() {
           </div>
           <Button variant="secondary">GET STARTED</Button>
         </div>
-        <div className="mt-[107px] flex items-start justify-between">
-          <div className="flex flex-col gap-[24px] w-[20%]">
+        <div className="mt-[64px] md:mt-[107px] flex flex-col lg:flex-row items-start justify-between gap-[48px]">
+          <div className="flex flex-col gap-[24px] w-[70%] lg:w-[20%]">
             <Image src={Logo} alt="Logo" className="w-[50%]" />
             <div className="font-medium text-white leading-[24px]">
               We Drive Real Result, More Traffic, More Leads, more Growth!
@@ -45,14 +46,14 @@ export default function Footer() {
               </div>
             </div>
           </div>
-          <div className="flex items-start justify-between gap-[100px]">
+          <div className="flex items-start justify-between w-full lg:w-[35%] md:gap-[100px]">
             <div>
               <div className="text-[#8D8D8D] mb-[24px]">Main Menu</div>
               <div className="flex flex-col items-start gap-[16px] text-white">
-                <div className="cursor-pointer">About Us</div>
-                <div className="cursor-pointer">Portofolio</div>
-                <div className="cursor-pointer">Services</div>
-                <div className="cursor-pointer">Pricing</div>
+                <NavLink to="/about" className="cursor-pointer">About Us</NavLink>
+                <NavLink to="/portofolio" className="cursor-pointer">Portofolio</NavLink>
+                <NavLink to="/services" className="cursor-pointer">Services</NavLink>
+                <NavLink to="/pricing" className="cursor-pointer">Pricing</NavLink>
                 <div className="cursor-pointer">Testimonial</div>
               </div>
             </div>
@@ -76,7 +77,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="flex items-start justify-between mt-[120px]">
+        <div className="flex flex-col md:flex-row items-start justify-between gap-[24px] mt-[80px] md:mt-[120px]">
           <div className="flex items-center gap-[8px]">
             <Icons name="copyRight" className="w-5" />
             <div className="text-white font-medium">

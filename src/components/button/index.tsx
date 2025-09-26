@@ -4,7 +4,7 @@ import clsx from "clsx";
 import Icons from "../icon";
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
-    variant?: "primary" | "secondary" | "form";
+    variant?: "primary" | "secondary" | "form" | "back";
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -16,24 +16,25 @@ const Button: React.FC<ButtonProps> = ({
     return (
         <button
             className={clsx(
-                "flex rounded-full font-semibold cursor-pointer",
+                "rounded-full font-semibold cursor-pointer text-[14px] md:text-[16px]",
                 {
-                    "bg-[#070707] text-white items-center gap-[24px] p-[6px] pl-[24px]": variant === "primary",
-                    "bg-[#fff] text-[#070707] items-center gap-[24px] p-[6px] pl-[24px] ": variant === "secondary",
-                    "bg-green-600 text-white hover:bg-green-700 focus:ring-green-500": variant === "form",
+                    "flex bg-[#070707] text-white items-center gap-[24px] p-[6px] pl-[24px]": variant === "primary",
+                    "flex bg-[#fff] text-[#070707] items-center gap-[16px] md:gap-[24px] p-[6px] pl-[20px] md:pl-[24px] ": variant === "secondary",
+                    "flex bg-[#1146F2] text-white items-center justify-center": variant === "form",
+                    "inline-flex bg-[#070707] text-white items-center justify-center py-[12px] px-[24px]": variant === "back",
                 },
                 className
-            )}
+            )}y-
             {...props}
         >
             {children}
             <div
                 className={clsx(
-                    "w-[40px] h-[40px] p-[10px] rounded-full",
+                    "w-[36px] md:w-[40px] h-[36px] md:h-[40px] p-[10px] rounded-full",
                     {
                         "bg-white": variant === "primary",
                         "bg-[#070707]": variant === "secondary",
-                        "hidden": variant === "form",
+                        "hidden": variant === "form" || variant === "back",
                     },
                 )}>
                 <Icons name="arrowRight" color={variant === "primary" ? "#070707" : "#fff"}  noDarkMode/>

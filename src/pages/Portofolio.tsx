@@ -7,7 +7,7 @@ import Testimonials from "@/page-section/Testimonials";
 export default function Portofolio() {
     return (
         <div>
-            <Hero />
+            {/* <Hero />
 
             <LatestProject />
 
@@ -15,7 +15,7 @@ export default function Portofolio() {
 
             <Faq />
 
-            <Testimonials />
+            <Testimonials /> */}
         </div>
     )
 }

@@ -14,13 +14,13 @@ gsap.registerPlugin(useGSAP);
 export default function Services() {
     return (
         <div>
-            <Hero />
+            {/* <Hero />
 
             <OurServices />
 
             <Faq />
 
-            <Testimonials />
+            <Testimonials /> */}
         </div>
     )
 }

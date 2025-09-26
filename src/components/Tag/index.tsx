@@ -7,12 +7,14 @@ interface TagProps extends React.HTMLAttributes<HTMLParagraphElement> {
     className?: string;
     color?: string;
     noDarkMode?: boolean;
+    noIcon?: boolean;
 }
 
 const Tag: React.FC<TagProps> = ({
     className = "",
     color = "#070707",
     noDarkMode = false,
+    noIcon = false,
     children,
 }) => {
     const { theme } = useTheme()
@@ -23,7 +25,7 @@ const Tag: React.FC<TagProps> = ({
             !noDarkMode && "dark:text-white",
             className,
         )} style={{ color: color }}>
-            <Icons name="starsSparkle" className="w-3" color={!noDarkMode && theme === 'dark' ? "#fff" : color} />
+            {!noIcon && <Icons name="starsSparkle" className="w-3" color={!noDarkMode && theme === 'dark' ? "#fff" : color} />}
             {children}
         </div>
     );

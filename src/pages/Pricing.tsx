@@ -16,7 +16,7 @@ gsap.registerPlugin(useGSAP);
 export default function Pricing() {
     return (
         <div>
-            <Hero />
+            {/* <Hero />
 
             <Benefits />
 
@@ -24,7 +24,7 @@ export default function Pricing() {
 
             <Faq />
 
-            <Testimonials />
+            <Testimonials /> */}
         </div>
     )
 }

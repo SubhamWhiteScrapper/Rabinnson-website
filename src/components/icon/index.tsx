@@ -15,6 +15,10 @@ import IcCopyRight from '@/assets/icons/copyRight.svg?react';
 import IcTrendsBlue from '@/assets/icons/trendsBlue.svg?react';
 import IcRocketBlue from '@/assets/icons/rocketBlue.svg?react';
 import IcTargetBlue from '@/assets/icons/targetBlue.svg?react';
+import IcChats from '@/assets/icons/chats.svg?react';
+import IcMap from '@/assets/icons/map.svg?react';
+import IcPhone from '@/assets/icons/phone.svg?react';
+import IcMenu from '@/assets/icons/menu.svg?react';
 
 import clsx from "clsx";
 import { useTheme } from '@/context/ThemeProvider';
@@ -37,6 +41,10 @@ const iconMap = {
     trendsBlue: IcTrendsBlue,
     rocketBlue: IcRocketBlue,
     targetBlue: IcTargetBlue,
+    chats: IcChats,
+    map: IcMap,
+    phone: IcPhone,
+    menu: IcMenu,
 };
 
 interface IconProps {

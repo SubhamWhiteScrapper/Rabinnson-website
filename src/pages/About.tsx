@@ -18,7 +18,7 @@ export default function About() {
     return (
         <div>
 
-            <Hero />
+            {/* <Hero />
 
             <AboutUs />
 
@@ -28,7 +28,7 @@ export default function About() {
 
             <Faq />
 
-            <Testimonials />
+            <Testimonials /> */}
         </div>
     )
 }
