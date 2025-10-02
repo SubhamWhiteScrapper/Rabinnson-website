@@ -74,13 +74,18 @@ const Typography: React.FC<TypographyProps> = ({
   return React.createElement(
     Tag,
     {
-      className: clsx(!noDarkMode && "dark:text-white", className),
+      className: clsx(
+        !noDarkMode && "dark:text-white",
+        color === "#070707" ? "text-[#070707]" : "",
+        className
+      ),
       style: {
         fontSize: fontSize ? `${fontSize}px` : undefined,
         fontWeight: fontWeight,
         lineHeight: lh ? `${lh}px` : undefined,
         letterSpacing: ls ? `${ls}px` : undefined,
-        color: color,
+        // Hapus color jika ingin Tailwind dark mode berjalan
+        ...(noDarkMode && color ? { color } : {}),
       },
       ...props,
     },

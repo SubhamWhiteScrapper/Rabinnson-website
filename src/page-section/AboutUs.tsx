@@ -32,7 +32,7 @@ export default function AboutUs() {
             scrollTrigger: {
                 trigger: descAboutUsRef.current,
                 start: "top 70%",
-                end: "bottom 10%",
+                end: "bottom 30%",
                 scrub: 1,
             },
         })
