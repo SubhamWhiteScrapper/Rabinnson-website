@@ -5,7 +5,7 @@ const Hero = React.lazy(() => import("@/page-section/notFound/Hero"));
 export default function NotFound() {
   return (
     <div>
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense>
         <Hero />
       </Suspense>
     </div>

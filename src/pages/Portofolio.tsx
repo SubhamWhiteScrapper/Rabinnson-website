@@ -9,7 +9,7 @@ const Testimonials = React.lazy(() => import("@/page-section/Testimonials"));
 export default function Portofolio() {
     return (
         <div>
-            <Suspense fallback={<div>Loading...</div>}>
+            <Suspense>
                 <Hero />
                 <LatestProject />
                 <CaseStudy />

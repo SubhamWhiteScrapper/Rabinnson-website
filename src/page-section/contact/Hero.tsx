@@ -19,13 +19,13 @@ export default function Hero() {
                             <img src={Avatar3} alt="Avatar3" className="w-[32px] ml-[-8px]" />
                             <img src={Avatar4} alt="Avatar4" className="w-[32px] ml-[-8px]" />
                         </div>
-                        <Typography color="#fff" className="md:hidden">Client Worldwide</Typography>
+                        <Typography color="#fff" noDarkMode className="md:hidden">Client Worldwide</Typography>
                     </div>
                     <Typography as="div" color="#fff" size={72} sizeTablet={52} sizeMobile={40} weight={600} lineHeight={85} lineHeightTablet={64} lineHeightMobile={52} letterSpacing={-2.16} letterSpacingMobile={-1.2} noDarkMode>
                         Connect With Us – Let's
                         Elevate Your Brand!
                     </Typography>
-                    <Typography color="#fff" size={18} className="md:w-[80%]">
+                    <Typography color="#fff" noDarkMode size={18} className="md:w-[80%]">
                         Choose a plan that fits your goals and budget, offering scalable solutions with transparent pricing and no hidden fees
                     </Typography>
                     <Button variant="primary" className="mt-[32px]">GET STARTED</Button>

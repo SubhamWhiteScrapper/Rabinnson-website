@@ -17,7 +17,7 @@ export default function RootLayout({ children }: PropsWithChildren) {
             {/* HEADER SECTION */}
             <Header mobileOpen={openMobileNav} onOpenMobileNav={handleOpenMobileNav} />
 
-            <MobileNavigation open={openMobileNav} />
+            <MobileNavigation open={openMobileNav} handleOpen={handleOpenMobileNav} />
 
             <ScrollToTop />
 

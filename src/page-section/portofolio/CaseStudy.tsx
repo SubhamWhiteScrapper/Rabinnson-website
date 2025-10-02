@@ -29,7 +29,7 @@ export default function CaseStudy() {
                 <Tag color="#fff">Case Study</Tag>
                 <div className="w-full flex flex-col lg:flex-row justify-between items-start lg:items-end self-stretch gap-[16px] mt-[24px]">
                     <div className="flex flex-col items-start gap-[24px] w-full lg:w-[50%]">
-                        <Typography as="div" size={48} sizeMobile={32} weight={700} lineHeightMobile={41.6} lineHeight={56} color="#fff">
+                        <Typography as="div" noDarkMode size={48} sizeMobile={32} weight={700} lineHeightMobile={41.6} lineHeight={56} color="#fff">
                             Case Study 1: SEO Growth – Before & After Analytics
                         </Typography>
                     </div>

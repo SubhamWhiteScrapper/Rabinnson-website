@@ -5,7 +5,7 @@ import Button from "@/components/button";
 export default function Hero() {
     return (
         <HeroBackground>
-            <div className="min-h-[75dvh] md:min-h-[70dvh] lg:min-h-[68dvh] w-full flex flex-col items-center">
+            <div className="min-h-[75dvh] md:min-h-[70dvh] lg:min-h-[67dvh] w-full flex flex-col items-center">
                 <div className="flex flex-col items-center gap-[24px]">
                     <Typography as="div" color="#fff" className="text-center" size={48} weight={600} letterSpacing={-1.44} noDarkMode>
                         Ooops! <br className="md:hidden" />

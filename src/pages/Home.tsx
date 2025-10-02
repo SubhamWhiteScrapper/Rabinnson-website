@@ -20,7 +20,7 @@ gsap.registerPlugin(useGSAP);
 export default function Home() {
   return (
     <div className="">
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense>
         <Hero />
         <AboutUs />
         <LatestProject />

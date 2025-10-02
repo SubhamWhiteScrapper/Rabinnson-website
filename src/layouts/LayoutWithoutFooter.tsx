@@ -12,11 +12,11 @@ export default function LayoutWithoutFooter({ children }: PropsWithChildren) {
         setOpenMobileNav(!openMobileNav);
     }
     return (
-        <div>
+        <div className='overflow-hidden'>
             {/* HEADER SECTION */}
             <Header mobileOpen={openMobileNav} onOpenMobileNav={handleOpenMobileNav} />
 
-            <MobileNavigation open={openMobileNav} />
+            <MobileNavigation open={openMobileNav}  handleOpen={handleOpenMobileNav}/>
 
             <ScrollToTop />
 

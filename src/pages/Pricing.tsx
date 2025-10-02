@@ -17,7 +17,7 @@ gsap.registerPlugin(useGSAP);
 export default function Pricing() {
     return (
         <div>
-            <Suspense fallback={<div>Loading...</div>}>
+            <Suspense>
                 <Hero />
                 <Benefits />
                 <PricingSection />

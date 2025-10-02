@@ -20,7 +20,7 @@ export default function Hero() {
                         More Traffic, More Leads,
                         More Growth!
                     </Typography>
-                    <Typography color="#fff" size={18} className="mt-[24px] lg:w-[60%]">
+                    <Typography color="#fff" noDarkMode size={18} className="mt-[24px] lg:w-[60%]">
                         Your success is our mission. We create custom digital marketing strategies that increase brand awareness, engagement, and revenue.
                     </Typography>
                     <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
@@ -32,7 +32,7 @@ export default function Hero() {
                         <img src={Avatar3} alt="Avatar3" className="w-[32px] ml-[-8px]" />
                         <img src={Avatar4} alt="Avatar4" className="w-[32px] ml-[-8px]" />
                     </div>
-                    <Typography color="#fff">Client Worldwide</Typography>
+                    <Typography color="#fff" noDarkMode>Client Worldwide</Typography>
                 </div>
             </div>
             <div className="flex items-center gap-[40px] mt-[48px] lg:hidden">

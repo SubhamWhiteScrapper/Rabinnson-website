@@ -55,7 +55,7 @@ export default function Hero() {
                     <Typography as="div" color="#fff" size={72} sizeTablet={52} sizeMobile={40} weight={600} lineHeight={85} lineHeightTablet={64} lineHeightMobile={52} letterSpacing={-2.16} letterSpacingMobile={-1.2} className="text-[72px]" noDarkMode>
                         Creative Strategies, Impactful Results, Digital Excellence
                     </Typography>
-                    <Typography color="#fff" size={18} className="mt-[24px] lg:w-[65%]">
+                    <Typography color="#fff" size={18} noDarkMode className="mt-[24px] lg:w-[65%]">
                         We craft innovative digital strategies that drive engagement, enhance brand visibility, and deliver measurable results for your business growth.
                     </Typography>
                     <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
@@ -67,7 +67,7 @@ export default function Hero() {
                         <img src={Avatar3} alt="Avatar3" className="w-[32px] ml-[-8px]" />
                         <img src={Avatar4} alt="Avatar4" className="w-[32px] ml-[-8px]" />
                     </div>
-                    <Typography color="#fff">Client Worldwide</Typography>
+                    <Typography color="#fff" noDarkMode>Client Worldwide</Typography>
                 </div>
             </div>
             <div className="mt-[60px] py-[48px] md:py-[60px] flex flex-col items-center gap-[32px]">

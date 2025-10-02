@@ -7,7 +7,7 @@ const Testimonials = React.lazy(() => import("@/page-section/Testimonials"));
 export default function Contact() {
     return (
         <div>
-            <Suspense fallback={<div>Loading...</div>}>
+            <Suspense>
                 <Hero />
                 <Form />
                 <Testimonials />

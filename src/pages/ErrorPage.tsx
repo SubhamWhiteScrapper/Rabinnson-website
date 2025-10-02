@@ -5,7 +5,7 @@ const Hero = React.lazy(() => import("@/page-section/errorPage/Hero"));
 export default function ErrorPage() {
   return (
     <div>
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense>
         <Hero />
       </Suspense>
     </div>
