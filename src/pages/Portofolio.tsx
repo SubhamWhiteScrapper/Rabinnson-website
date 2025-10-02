@@ -1,21 +1,21 @@
-import Hero from "@/page-section/portofolio/Hero";
-import LatestProject from "@/page-section/portofolio/LatestProject";
-import CaseStudy from "@/page-section/portofolio/CaseStudy";
-import Faq from "@/page-section/Faq";
-import Testimonials from "@/page-section/Testimonials";
+import React, { Suspense } from "react";
+
+const Hero = React.lazy(() => import("@/page-section/portofolio/Hero"));
+const LatestProject = React.lazy(() => import("@/page-section/portofolio/LatestProject"));
+const CaseStudy = React.lazy(() => import("@/page-section/portofolio/CaseStudy"));
+const Faq = React.lazy(() => import("@/page-section/Faq"));
+const Testimonials = React.lazy(() => import("@/page-section/Testimonials"));
 
 export default function Portofolio() {
     return (
         <div>
-            {/* <Hero />
-
-            <LatestProject />
-
-            <CaseStudy />
-
-            <Faq />
-
-            <Testimonials /> */}
+            <Suspense fallback={<div>Loading...</div>}>
+                <Hero />
+                <LatestProject />
+                <CaseStudy />
+                <Faq />
+                <Testimonials />
+            </Suspense>
         </div>
     )
 }

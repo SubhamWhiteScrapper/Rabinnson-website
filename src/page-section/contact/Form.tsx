@@ -4,8 +4,8 @@ import Button from "@/components/button";
 
 export default function Form() {
     return (
-        <div className="bg-white dark:bg-[#070707] flex justify-center items-center py-[80px] px-[72px]">
-            <div className="w-[35%] flex flex-col items-start gap-[48px]">
+        <div className="bg-white dark:bg-[#070707] flex justify-center items-center py-[48px] md:py-[80px] px-[16px] md:px-[72px]">
+            <div className="w-full lg:w-[35%] flex flex-col items-start gap-[48px]">
                 <div className="flex flex-col items-start gap-[24px]">
                     <Typography size={32} weight={600}>
                         Chat Our Team

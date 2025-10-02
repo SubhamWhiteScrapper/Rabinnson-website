@@ -1,15 +1,17 @@
-import Hero from "@/page-section/contact/Hero"
-import Testimonials from "@/page-section/Testimonials"
-import Form from "@/page-section/contact/Form"
+import React, { Suspense } from "react";
+
+const Hero = React.lazy(() => import("@/page-section/contact/Hero"));
+const Form = React.lazy(() => import("@/page-section/contact/Form"));
+const Testimonials = React.lazy(() => import("@/page-section/Testimonials"));
 
 export default function Contact() {
     return (
         <div>
-            {/* <Hero />
-
-            <Form />
-
-            <Testimonials /> */}
+            <Suspense fallback={<div>Loading...</div>}>
+                <Hero />
+                <Form />
+                <Testimonials />
+            </Suspense>
         </div>
     )
 }

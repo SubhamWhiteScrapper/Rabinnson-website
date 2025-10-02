@@ -11,15 +11,15 @@ import Portofolio5 from '@/assets/images/Portfolio-5.png';
 
 export default function LatestProject() {
     return (
-        <div className="bg-white dark:bg-[#070707] w-full px-[72px] py-[80px]">
-            <div className="flex justify-between items-end w-full">
+        <div className="bg-white dark:bg-[#070707] w-full px-[20px] md:px-[72px] py-[48px] md:py-[80px]">
+            <div className="flex flex-col md:flex-row justify-between items-start md:items-end w-full gap-[24px]">
                 <div className="flex flex-col items-start gap-[24px]">
                     <Tag>
-                        <Typography size={14} weight={500}>Latest Projects</Typography>
+                        <Typography size={14} sizeMobile={12} weight={500}>Latest Projects</Typography>
                     </Tag>
-                    <div className="text-[48px] font-bold leading-[56px] text-[#070707] dark:text-[#fff]">
+                    <div className="text-[32px] md:text-[48px] font-bold leading-[41.6px] md:leading-[56px] text-[#070707] dark:text-[#fff]">
                         Showcasing Creativity, <br />
-                        Inspiring <img src={Eclipse} alt="Eclipse" className="inline w-20" /> Possibilities
+                        Inspiring <img src={Eclipse} alt="Eclipse" className="inline w-10 md:w-20" /> Possibilities
                     </div>
                 </div>
                 <div className="flex gap-[10px] border-b border-[#070707] dark:border-[#fff] cursor-pointer">
@@ -28,14 +28,24 @@ export default function LatestProject() {
                 </div>
             </div>
             <div className="mt-[64px] grid grid-rows-[auto_1fr] gap-3">
-                <div className="grid grid-cols-2 gap-3">
-                    <img src={Portofolio1} alt="Portofolio1" />
-                    <img src={Portofolio2} alt="Portofolio2" />
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div className="aspect-[16/9] w-full md:aspect-auto">
+                        <img src={Portofolio1} alt="Portofolio1" className="w-full h-full object-cover" />
+                    </div>
+                    <div className="aspect-[16/9] w-full md:aspect-auto">
+                        <img src={Portofolio2} alt="Portofolio2" className="w-full h-full object-cover" />
+                    </div>
                 </div>
-                <img src={Portofolio3} alt="Portofolio3" />
-                <div className="grid grid-cols-2 gap-3">
-                    <img src={Portofolio4} alt="Portofolio4" />
-                    <img src={Portofolio5} alt="Portofolio5" />
+                <div className="aspect-[16/9] w-full md:aspect-auto">
+                    <img src={Portofolio3} alt="Portofolio3" className="w-full h-full object-cover" />
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div className="aspect-[16/9] w-full md:aspect-auto">
+                        <img src={Portofolio4} alt="Portofolio4" className="w-full h-full object-cover" />
+                    </div>
+                    <div className="aspect-[16/9] w-full md:aspect-auto">
+                        <img src={Portofolio5} alt="Portofolio5" className="w-full h-full object-cover"/>
+                    </div>
                 </div>
             </div>
         </div>

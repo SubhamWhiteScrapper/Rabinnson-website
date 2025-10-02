@@ -12,25 +12,25 @@ export default function PricingSection() {
         setSelected(value);
     };
     return (
-        <div className="bg-white dark:bg-[#070707] w-full px-[72px] py-[80px] flex flex-col items-center gap-[24px]">
+        <div className="bg-white dark:bg-[#070707] w-full px-[16px] md:px-[72px] py-[80px] flex flex-col items-center gap-[24px]">
             <Tag>
-                <Typography size={14} weight={500}>Pricing</Typography>
+                <Typography size={14} sizeMobile={12} weight={500}>Pricing</Typography>
             </Tag>
             <div className="flex flex-col items-center gap-[40px]">
                 <div className="flex flex-col items-center gap-[24px]">
-                    <Typography as="div" size={48} weight={700} lineHeight={56} className="w-[65%] text-center">
+                    <Typography as="div" size={48} sizeMobile={32} weight={700} lineHeight={56} lineHeightMobile={41.6} className="w-full lg:w-[65%] text-center">
                         Upgrade Today – Unlock More
                         Features, More Power, More Growth!
                     </Typography>
-                    <Typography as="div" size={14} lineHeight={24} className="text-center w-[40%]">
+                    <Typography as="div" size={14} lineHeight={24} className="text-center w-full md:w-[80%] lg:w-[40%]">
                         Investing in your growth has never been easier. Discover our flexible pricing
                         plans  and unlock a world of possibilities.
                     </Typography>
                 </div>
             </div>
             <Toggle textLeft="Monthly" textRight="Annually" onToggle={handleToggle} />
-            <div className="bg-[#EEE] dark:bg-[#1D1D1D] flex items-start gap-[24px] p-[24px] rounded-[20px] w-[75%]">
-                <div className="w-[50%] rounded-[12px] p-[24px] cursor-pointer hover:bg-white group hover:dark:bg-[#393939] transition-all duration-300">
+            <div className="bg-[#EEE] dark:bg-[#1D1D1D] flex flex-col lg:flex-row items-start gap-[24px] p-[24px] rounded-[20px] w-full md:w-[75%]">
+                <div className="w-full lg:w-[50%] rounded-[12px] p-[24px] cursor-pointer hover:bg-white group hover:dark:bg-[#393939] transition-all duration-300">
                     <Typography size={32} weight={600} lineHeight={40}>
                         Standard Plan
                     </Typography>
@@ -74,8 +74,8 @@ export default function PricingSection() {
                         </div>
                     </div>
                 </div>
-                <div className="w-[50%] rounded-[12px] p-[24px] relative cursor-pointer hover:bg-white hover:dark:bg-[#393939] group transition-all duration-300">
-                    <div className="absolute top-0 right-10 p-[8px] text-[14px] text-white bg-gradient-to-r from-blue-500 to-purple-500 rounded-b-[8px]">
+                <div className="w-full lg:w-[50%] rounded-[12px] p-[24px] relative cursor-pointer hover:bg-white hover:dark:bg-[#393939] group transition-all duration-300">
+                    <div className="absolute top-0 right-2 lg:right-10 p-[8px] text-[14px] text-white bg-gradient-to-r from-blue-500 to-purple-500 rounded-b-[8px]">
                         Best Value!
                     </div>
                     <Typography size={32} weight={600} lineHeight={40}>

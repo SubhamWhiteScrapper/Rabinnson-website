@@ -1,8 +1,9 @@
 interface Props {
     children?: React.ReactNode
+    component?: React.ReactNode
 }
 export default function HeroBackground(props: Props) {
-    const { children } = props
+    const { children, component } = props
     return (
         <div className="relative overflow-hidden">
             <div className="absolute w-full bg-black pt-[25rem] -z-10">
@@ -13,6 +14,7 @@ export default function HeroBackground(props: Props) {
             <div className="px-[20px] pb-[48px] pt-[118px] md:px-[72px] md:pb-[80px] lg:pt-[192px]">
                 {children}
             </div>
+            {component}
         </div>
     )
 }

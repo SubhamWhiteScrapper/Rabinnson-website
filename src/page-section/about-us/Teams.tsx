@@ -21,23 +21,23 @@ const members: member[] = [
 export default function Teams() {
     return (
         <div className="bg-white dark:bg-[#070707] w-full">
-            <div className="flex justify-between items-end w-full px-[72px] pt-[80px]">
-                <div className="flex flex-col items-start gap-[24px] w-[50%]">
+            <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-[16px] w-full px-[16px] md:px-[72px] pt-[48px] md:pt-[60px]">
+                <div className="flex flex-col items-start gap-[24px] w-full lg:w-[50%]">
                     <Tag>
-                        <Typography size={14} weight={500}>Meet The Teams</Typography>
+                        <Typography size={14} sizeMobile={12} weight={500}>Meet The Teams</Typography>
                     </Tag>
-                    <div className="text-[48px] font-bold leading-[56px] text-[#070707] dark:text-[#fff]">
+                    <div className="text-[32px] md:text-[48px] font-bold leading-[41.6px] md:leading-[56px] text-[#070707] dark:text-[#fff]">
                         Passionate Experts, Driven
                         by Innovation & Results
                     </div>
                 </div>
-                <div className="flex gap-[10px] w-[40%]">
+                <div className="flex gap-[10px] w-full lg:w-[40%]">
                     <Typography size={16} weight={500} lineHeight={24}>
                         Meet the creative minds behind our success—dedicated professionals committed to delivering innovative solutions and driving impactful digital growth
                     </Typography>
                 </div>
             </div>
-            <div className="mt-[80px] pl-[72px] pb-[80px]">
+            <div className="mt-[60px] md:mt-[80px] pl-[16px] md:pl-[72px] pb-[48px] md:pb-[80px]">
                 <Carousel
                     items={members}
                 />

@@ -80,43 +80,59 @@ export default function Testimonials() {
   const current = testimonials[currentIndex];
 
   return (
-    <div className="bg-white dark:bg-[#070707] w-full px-[72px] py-[80px] flex flex-col items-center justify-center gap-[64px]">
+    <div className="bg-white dark:bg-[#070707] w-full px-[16px] md:px-[72px] py-[48px] md:py-[80px] flex flex-col items-center justify-center gap-[64px]">
       <Tag>
-        <Typography size={14} weight={500}>Client Testimonials</Typography>
+        <Typography size={14} sizeMobile={12} weight={500}>Client Testimonials</Typography>
       </Tag>
 
-      <div className="relative w-full px-[32px] text-center">
+      <div className="relative w-full md:px-[32px] text-center">
         <button
           onClick={prev}
-          className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff]"
+          className="hidden md:inline absolute left-4 top-1/2 transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff]"
         >
           <Icons name="arrowLeft" />
         </button>
 
         <button
           onClick={next}
-          className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff]"
+          className="hidden md:inline absolute right-4 top-1/2 transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff]"
         >
           <Icons name="arrowRight" />
         </button>
 
-        <div className="w-[75%] mx-auto" ref={contentRef}>
-          <p className="text-[40px] font-semibold text-[#070707] dark:text-[#fff] leading-[48px]">
+        <div className="w-full md:w-[75%] md:mx-auto" ref={contentRef}>
+          <p className="text-[24px] md:text-[40px] font-semibold text-[#070707] dark:text-[#fff] leading-[31.6px] md:leading-[48px]">
             {current.message}
           </p>
 
-          <div className="mt-[64px] flex items-center justify-center gap-[20px]">
+          <div className="mt-[48px] md:mt-[64px] flex flex-col md:flex-row items-center justify-center gap-[12px] md:gap-[20px]">
             <img
               src={current.avatar}
               alt={current.name}
-              className="w-13 h-13 rounded-full object-cover"
+              className="w-11 md:w-13 h-11 md:h-13 rounded-full object-cover"
             />
-            <div className="text-left">
-              <p className="font-bold text-[#070707] dark:text-[#fff] text-[20px]">
+            <div className="text-center md:text-left">
+              <p className="font-bold text-[#070707] dark:text-[#fff] text-[16px] md:text-[20px]">
                 {current.name}
               </p>
-              <p className="text-[#070707] dark:text-[#fff]">{current.role}</p>
+              <p className="text-[14px] md:text-[16px] text-[#070707] dark:text-[#fff]">{current.role}</p>
             </div>
+          </div>
+
+          <div className="w-full flex justify-center items-center gap-[24px] mt-[48px] md:hidden">
+            <button
+              onClick={prev}
+              className="bg-white border border-[#1146F2] rounded-full w-[32px] h-[32px] p-[8px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff]"
+            >
+              <Icons name="arrowLeft" />
+            </button>
+
+            <button
+              onClick={next}
+              className="bg-white border border-[#1146F2] rounded-full w-[32px] h-[32px] p-[8px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff]"
+            >
+              <Icons name="arrowRight" />
+            </button>
           </div>
         </div>
       </div>

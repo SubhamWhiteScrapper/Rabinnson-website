@@ -53,7 +53,7 @@ const Carousel: React.FC<CarouselProps> = ({ items }) => {
                     {items.map((member, index) => (
                         <div
                             key={`member_${index}`}
-                            className="flex flex-col items-start gap-[12px] w-[310px] flex-shrink-0"
+                            className="flex flex-col items-start gap-[12px] w-[290px] md:w-[310px] flex-shrink-0"
                         >
                             <div className="relative bg-[#EEE] dark:bg-[#1D1D1D] rounded-[12px]">
                                 <div className="absolute left-3 top-3 flex items-center gap-[4px] bg-gradient-to-r from-blue-500 to-purple-500 text-white text-[12px] px-[10px] py-[6px] rounded-full">
@@ -72,18 +72,18 @@ const Carousel: React.FC<CarouselProps> = ({ items }) => {
                 </div>
             </div>
 
-            <div className="mt-[80px] w-full flex items-center justify-center gap-[24px]">
+            <div className="mt-[48px] md:mt-[80px] w-full flex items-center justify-center gap-[24px]">
                 <button
                     onClick={handlePrev}
                     disabled={currentIndex === 0}
-                    className="transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff] disabled:opacity-30"
+                    className="transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[32px] md:w-[48px] h-[32px] md:h-[48px] p-[8px] md:p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff] disabled:opacity-30"
                 >
                     <Icons name="arrowLeft" />
                 </button>
                 <button
                     onClick={handleNext}
                     disabled={currentIndex === totalItems - visibleCount}
-                    className="transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[48px] h-[48px] p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff] disabled:opacity-30"
+                    className="transform -translate-y-1/2 bg-white border border-[#1146F2] rounded-full w-[32px] md:w-[48px] h-[32px] md:h-[48px] p-[8px] md:p-[10px] flex items-center justify-center dark:bg-[#070707] dark:text-[#fff] disabled:opacity-30"
                 >
                     <Icons name="arrowRight" />
                 </button>

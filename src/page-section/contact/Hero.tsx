@@ -10,24 +10,27 @@ import Avatar4 from '@/assets/images/avatar-4.png';
 export default function Hero() {
     return (
         <HeroBackground>
-            <div className="w-[60%] mx-auto flex flex-col items-center text-center justify-center gap-[160px]">
-                <div className="w-full flex flex-col items-center gap-[24px]">
-                    <div className="flex items-center">
-                        <img src={Avatar1} alt="Avatar1" className="w-[32px]" />
-                        <img src={Avatar2} alt="Avatar2" className="w-[32px] ml-[-8px]" />
-                        <img src={Avatar3} alt="Avatar3" className="w-[32px] ml-[-8px]" />
-                        <img src={Avatar4} alt="Avatar4" className="w-[32px] ml-[-8px]" />
+            <div className="w-full lg:w-[60%] lg:mx-auto flex flex-col items-start lg:items-center lg:text-center justify-center gap-[72px] lg:gap-[160px]">
+                <div className="w-full flex flex-col items-start lg:items-center gap-[24px]">
+                    <div className="flex flex-col items-start gap-[12px] pt-[24px]">
+                        <div className="flex items-center">
+                            <img src={Avatar1} alt="Avatar1" className="w-[32px]" />
+                            <img src={Avatar2} alt="Avatar2" className="w-[32px] ml-[-8px]" />
+                            <img src={Avatar3} alt="Avatar3" className="w-[32px] ml-[-8px]" />
+                            <img src={Avatar4} alt="Avatar4" className="w-[32px] ml-[-8px]" />
+                        </div>
+                        <Typography color="#fff" className="md:hidden">Client Worldwide</Typography>
                     </div>
-                    <Typography as="div" color="#fff" size={72} weight={600} lineHeight={85} className="text-[72px]" noDarkMode>
+                    <Typography as="div" color="#fff" size={72} sizeTablet={52} sizeMobile={40} weight={600} lineHeight={85} lineHeightTablet={64} lineHeightMobile={52} letterSpacing={-2.16} letterSpacingMobile={-1.2} noDarkMode>
                         Connect With Us – Let's
                         Elevate Your Brand!
                     </Typography>
-                    <Typography color="#fff" size={18} className="w-[80%]">
+                    <Typography color="#fff" size={18} className="md:w-[80%]">
                         Choose a plan that fits your goals and budget, offering scalable solutions with transparent pricing and no hidden fees
                     </Typography>
                     <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
                 </div>
-                <div className="flex items-start justify-between w-[90%]">
+                <div className="flex flex-col lg:flex-row items-start justify-between gap-[32px] w-full lg:w-[90%]">
                     <div className="flex items-center gap-[24px]">
                         <div className="bg-[#1D1D1D] dark:bg-[#393939] rounded-[12px] p-[12px]">
                             <Icons name="chats" className="w-[24px] h-[24px]" color="#fff" />

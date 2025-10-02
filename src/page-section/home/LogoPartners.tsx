@@ -45,8 +45,8 @@ export default function LogoPartners() {
     }, []);
 
     return (
-        <div className="bg-white dark:bg-[#070707] py-[60px] flex flex-col items-center gap-[32px]">
-            <Typography as="div" size={16} weight={500}>Adverza is used by over 69.000+ companies across the globe</Typography>
+        <div className="bg-white dark:bg-[#070707] py-[48px] md:py-[60px] flex flex-col items-center gap-[32px]">
+            <Typography as="div" size={16} weight={500} className="text-center px-[40px]">Adverza is used by over 69.000+ companies across the globe</Typography>
             <div className="overflow-hidden w-full" ref={sliderRef}>
                 <div className="flex items-center gap-20 slider-track">
                     {[...images, ...images].map((image, index) => (
@@ -54,7 +54,7 @@ export default function LogoPartners() {
                             key={index}
                             src={image.src}
                             alt={image.alt}
-                            className="w-[11%] flex-shrink-0"
+                            className="w-[30%] md:w-[11%] flex-shrink-0"
                         />
                     ))}
                 </div>

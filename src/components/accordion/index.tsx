@@ -9,10 +9,10 @@ export interface AccordionData {
 interface AccordionProps {
     items: AccordionData[];
     variant?: "primary" | "secondary";
-
+    className?: string;
 }
 
-const Accordion: React.FC<AccordionProps> = ({ items, variant = "primary", }) => {
+const Accordion: React.FC<AccordionProps> = ({ items, variant = "primary", className }) => {
     const [openIndex, setOpenIndex] = useState<number | null>(null);
 
     const handleToggle = (index: number) => {
@@ -20,7 +20,9 @@ const Accordion: React.FC<AccordionProps> = ({ items, variant = "primary", }) =>
     };
 
     return (
-        <div className="w-[100%] flex flex-col gap-[24px] overflow-hidden">
+        <div
+            className={`w-full flex flex-col gap-6 overflow-hidden ${className ?? ""}`}
+        >
             {items.map((item, index) => (
                 <AccordionItem
                     key={index}

@@ -32,7 +32,7 @@ export default function AboutUs() {
             scrollTrigger: {
                 trigger: descAboutUsRef.current,
                 start: "top 70%",
-                end: "top 20%",
+                end: "bottom 10%",
                 scrub: 1,
             },
         })
@@ -44,31 +44,31 @@ export default function AboutUs() {
 
 
     return (
-        <div className="bg-white dark:bg-[#070707] w-full px-[72px] py-[80px] flex justify-between items-start">
+        <div className="bg-white dark:bg-[#070707] w-full px-[20px] md:px-[72px] py-[48px] md:py-[80px] flex flex-col md:flex-row justify-between items-start gap-[24px]">
             <Tag>
-                <Typography size={14} weight={500}>About Us</Typography>
+                <Typography size={14} sizeMobile={12} weight={500}>About Us</Typography>
             </Tag>
-            <div className="w-[65%] flex flex-col gap-[80px]">
-                <div ref={descAboutUsRef} className="text-[40px] font-semibold leading-[48px]" style={{ whiteSpace: "pre-wrap" }}>
+            <div className="w-full md:w-[65%] flex flex-col gap-[48px] md:gap-[80px]">
+                <div ref={descAboutUsRef} className="text-[28px] md:text-[40px] font-semibold leading-[36.8px] md:leading-[48px]" style={{ whiteSpace: "pre-wrap" }}>
                     {descAboutUs.split("").map((char, index) => (
                         <span key={index} className="inline-block">
                             {char}
                         </span>
                     ))}
                 </div>
-                <div className="flex justify-between">
-                    <div className="flex flex-col items-start gap-[32px]">
+                <div className="flex flex-col md:flex-row justify-between gap-[32px]">
+                    <div className="flex flex-col items-start gap-[24px] md:gap-[32px]">
                         <img src={Group} alt="group" className="w-12" />
                         <div>
                             <Typography size={20} weight={700} lineHeight={32}>
                                 ROI Increased by 300%
                             </Typography>
-                            <Typography className="mt-[4px]">
+                            <Typography sizeMobile={14} className="mt-[4px]">
                                 Data-backed performance marketing
                             </Typography>
                         </div>
                     </div>
-                    <div className="flex flex-col items-start gap-[32px]">
+                    <div className="flex flex-col items-start gap-[24px] md:gap-[32px]">
                         <img src={Cash} alt="Cash" className="w-12" />
                         <div>
                             <Typography size={20} weight={700} lineHeight={32}>
@@ -79,7 +79,7 @@ export default function AboutUs() {
                             </Typography>
                         </div>
                     </div>
-                    <div className="flex flex-col items-start gap-[32px]">
+                    <div className="flex flex-col items-start gap-[24px] md:gap-[32px]">
                         <img src={Target} alt="Target" className="w-12" />
                         <div>
                             <Typography size={20} weight={700} lineHeight={32}>

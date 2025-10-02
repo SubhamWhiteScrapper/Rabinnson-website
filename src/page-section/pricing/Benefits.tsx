@@ -8,22 +8,22 @@ import TargetBlue from '@/assets/images/targetBlue.png';
 
 export default function Benefits() {
     return (
-        <div className="bg-white dark:bg-[#070707] w-full px-[72px] py-[80px]">
+        <div className="bg-white dark:bg-[#070707] w-full px-[16px] md:px-[72px] py-[60px] md:py-[80px]">
             <Tag>
-                <Typography size={14} weight={500}>Benefits</Typography>
+                <Typography size={14} sizeMobile={12} weight={500}>Benefits</Typography>
             </Tag>
-            <div className="flex justify-between items-start w-full mt-[24px]">
-                <div className="text-[48px] font-bold leading-[56px] text-[#070707] dark:text-[#fff] w-[50%]">
+            <div className="flex flex-col lg:flex-row justify-between items-start w-full mt-[24px] gap-[16px]">
+                <div className="text-[32px] md:text-[48px] font-bold leading-[41.6px] md:leading-[56px] text-[#070707] dark:text-[#fff] w-full lg:w-[50%]">
                     Benefits of Upgrading to <br />
-                    the Premium Plan <img src={Eclipse} alt="Eclipse" className="inline w-20" />
+                    the Premium Plan <img src={Eclipse} alt="Eclipse" className="inline w-12 md:w-20" />
                 </div>
-                <div className="flex gap-[10px] w-[30%]">
+                <div className="flex gap-[10px] w-full lg:w-[30%]">
                     <Typography size={16} weight={500}>
                         Get premium design talent at a predictable flat rate. Adibas offers versatile design solutions to meet all your business needs. Choose your plan now!
                     </Typography>
                 </div>
             </div>
-            <div className="mt-[64px] flex items-center gap-[24px]">
+            <div className="mt-[64px] flex flex-col lg:flex-row items-center gap-[24px]">
                 <div className="flex flex-1 shrink-0 basis-0 flex-col items-start gap-[32px] bg-[#EEE] dark:bg-[#1D1D1D] border border-[#EEE] rounded-[12px] p-[24px]">
                     <img src={Trends} alt="Trends" className="w-15" />
                     <div>
@@ -35,7 +35,7 @@ export default function Benefits() {
                         </Typography>
                     </div>
                 </div>
-                <div className="flex flex-1 shrink-0 basis-0 flex-col items-start gap-[32px] bg-[#EEE] dark:bg-[#1D1D1D] border border-[#EEE] rounded-[12px] p-[24px]">
+                <div className="flex  flex-1 shrink-0 basis-0 flex-col items-start gap-[32px] bg-[#EEE] dark:bg-[#1D1D1D] border border-[#EEE] rounded-[12px] p-[24px]">
                     <img src={Rocket} alt="Rocket" className="w-15" />
                     <div>
                         <Typography size={20} weight={700} lineHeight={32}>
@@ -58,7 +58,7 @@ export default function Benefits() {
                     </div>
                 </div>
             </div>
-            <div className="mt-[24px] flex items-center gap-[24px]">
+            <div className="mt-[24px] flex flex-col lg:flex-row items-center gap-[24px]">
                 <div className="flex flex-1 shrink-0 basis-0 flex-col items-start gap-[32px] bg-[#EEE] dark:bg-[#1D1D1D] border border-[#EEE] rounded-[12px] p-[24px]">
                     <img src={Trends} alt="Trends" className="w-15" />
                     <div>
