@@ -75,9 +75,9 @@ export default function Header({ mobileOpen = false, onOpenMobileNav }: HeaderPr
                     CONTACT US <Icons name="arrowRight" className="w-5" />
                 </NavLink>
             </div>
-            <div className="flex items-center gap-[24px]">
+            <div className="flex items-center gap-[24px] lg:hidden">
                 <Switch />
-                <div className="flex lg:hidden justify-center items-center w-[10%] cursor-pointer" onClick={onOpenMobileNav}>
+                <div className="flex justify-center items-center w-[10%] cursor-pointer" onClick={onOpenMobileNav}>
                     <div className="relative w-7 h-4 flex flex-col justify-center items-center">
                         <div ref={topBar} className="absolute w-6 h-[2px] bg-white rounded top-0 transition-all" />
                         <div ref={midBar} className="absolute w-6 h-[2px] bg-white rounded top-1/2 -translate-y-1/2 transition-all" />
