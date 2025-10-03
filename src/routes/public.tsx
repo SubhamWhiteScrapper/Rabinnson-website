@@ -37,7 +37,7 @@ export const PublicRoutes = [
         ),
         children: [
             { path: "*", element: <NotFound /> },
-            { path: "/error", element: <ErrorPage /> },
+            { path: "/test", element: <ErrorPage /> },
         ]
     }
 ]
