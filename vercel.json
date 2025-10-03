@@ -12,7 +12,6 @@
     }
   ],
   "rewrites": [
-    { "source": "/documentation/(.*)", "destination": "/documentation/build/$1" },
-    { "source": "/(.*)", "destination": "/dist/$1" }
+    { "source": "/(.*)", "destination": "/dist/index.html" }
   ]
 }
