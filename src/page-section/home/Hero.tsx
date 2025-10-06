@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom";
 import HeroBackground from "@/components/HeroBackground";
 import Typography from "@/components/typography";
 import Button from "@/components/button";
@@ -58,7 +59,9 @@ export default function Hero() {
                             <Typography color="#070707" className="mt-[8px]">Year of experiences</Typography>
                         </div>
                     </div>
-                    <div className="flex justify-between items-center gap-[8px] text-[#070707] text-[14px] dark:text-[#fff] cursor-pointer">SEE OUR PORTFOLIO <Icons name="arrowUpRight" className="w-5" /></div>
+                    <NavLink to="/portofolio">
+                        <div className="flex justify-between items-center gap-[8px] text-[#070707] text-[14px] dark:text-[#fff] cursor-pointer">SEE OUR PORTFOLIO <Icons name="arrowUpRight" className="w-5" /></div>
+                    </NavLink>
                     <Typography as="div" className="lg:hidden" color="#070707" size={28} weight={500} lineHeight={24}><Typography as="span" color="#8D8D8D" size={28} weight={500} lineHeight={24} noDarkMode >3</Typography>/5</Typography>
                 </div>
                 <div className="flex items-end gap-[24px] w-[50%] md:w-auto">

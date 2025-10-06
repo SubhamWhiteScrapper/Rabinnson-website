@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { NavLink } from "react-router-dom";
 
 import Icons from "@/components/icon";
 import Tag from "@/components/Tag"
@@ -40,9 +41,11 @@ export default function PricingSection() {
                     <Typography as="div" size={14} lineHeight={24} className="mt-[12px]">
                         Perfect for individuals and small businesses looking to establish their online presence.
                     </Typography>
-                    <div className="my-[32px] rounded-full border border-[#1D1D1D] dark:border-[#fff] dark:text-[#fff] py-[18px] flex items-center justify-center group-hover:bg-[#1146F2] group-hover:border-[#1146F2] group-hover:text-white group-hover:dark:text-[#070707]">
-                        <div>GET STARTED</div>
-                    </div>
+                    <NavLink to={"/contact"}>
+                        <div className="my-[32px] rounded-full border border-[#1D1D1D] dark:border-[#fff] dark:text-[#fff] py-[18px] flex items-center justify-center group-hover:bg-[#1146F2] group-hover:border-[#1146F2] group-hover:text-white group-hover:dark:text-[#070707]">
+                            <div>GET STARTED</div>
+                        </div>
+                    </NavLink>
                     <div className="flex flex-col items-start gap-[12px] dark:text-[#fff]">
                         <div className="flex items-center gap-[16px]">
                             <Icons name="arrowUpRight" className="w-5" />
@@ -87,9 +90,11 @@ export default function PricingSection() {
                     <Typography as="div" size={14} lineHeight={24} className="mt-[12px]">
                         Perfect for individuals and small businesses looking to establish their online presence.
                     </Typography>
-                    <div className="my-[32px] rounded-full border border-[#1D1D1D] dark:border-[#fff] dark:text-[#fff] py-[18px] flex items-center justify-center group-hover:bg-[#1146F2] group-hover:border-[#1146F2] group-hover:text-white group-hover:dark:text-[#070707]">
-                        <div>GET STARTED</div>
-                    </div>
+                    <NavLink to={"/contact"}>
+                        <div className="my-[32px] rounded-full border border-[#1D1D1D] dark:border-[#fff] dark:text-[#fff] py-[18px] flex items-center justify-center group-hover:bg-[#1146F2] group-hover:border-[#1146F2] group-hover:text-white group-hover:dark:text-[#070707]">
+                            <div>GET STARTED</div>
+                        </div>
+                    </NavLink>
                     <div className="flex flex-col items-start gap-[12px] dark:text-[#fff]">
                         <div className="flex items-center gap-[16px]">
                             <Icons name="arrowUpRight" className="w-5" />

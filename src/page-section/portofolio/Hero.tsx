@@ -16,6 +16,7 @@ import SliderPorto3 from '@/assets/images/slider-porto-3.png';
 import SliderPorto4 from '@/assets/images/slider-porto-4.png';
 import SliderPorto5 from '@/assets/images/slider-porto-5.png';
 import SliderPorto6 from '@/assets/images/slider-porto-6.png';
+import { NavLink } from "react-router-dom";
 
 const sliders = [
     { src: SliderPorto1, alt: "SliderPorto1", title: "Web Design", name: "Lumina", date: "24 Feb" },
@@ -76,7 +77,9 @@ export default function Hero() {
                     <Typography color="#fff" noDarkMode size={18} className="mt-[24px] w-full lg:w-[70%]">
                         Transforming ideas into digital success with innovative strategies, data-driven solutions, and creative marketing that elevate your brand's impact
                     </Typography>
-                    <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
+                    <NavLink to="/contact">
+                        <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
+                    </NavLink>
                 </div>
                 <div className="flex flex-col items-start lg:items-end gap-[12px] pt-[24px] order-1 lg:order-2">
                     <div className="flex items-center">

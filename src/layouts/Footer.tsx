@@ -26,7 +26,9 @@ export default function Footer() {
               Boost your business with targeted strategies that attract high-quality leads, enhance conversions, and accelerate
             </div>
           </div>
-          <Button variant="secondary">GET STARTED</Button>
+          <NavLink to="/contact">
+            <Button variant="secondary">GET STARTED</Button>
+          </NavLink>
         </div>
         <div className="mt-[64px] md:mt-[107px] flex flex-col lg:flex-row items-start justify-between gap-[48px]">
           <div className="flex flex-col gap-[24px] w-[70%] lg:w-[20%]">

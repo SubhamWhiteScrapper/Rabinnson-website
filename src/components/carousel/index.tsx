@@ -1,4 +1,4 @@
-import React, { useRef, useState } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import { gsap } from "gsap";
 import Icons from "@/components/icon";
 import Typography from "../typography";
@@ -17,8 +17,8 @@ interface CarouselProps {
 const Carousel: React.FC<CarouselProps> = ({ items }) => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const sliderRef = useRef<HTMLDivElement>(null);
+    const [visibleCount, setVisibleCount] = useState(1);
 
-    const visibleCount = 1;
     const totalItems = items.length;
 
     const handleNext = () => {
@@ -38,13 +38,30 @@ const Carousel: React.FC<CarouselProps> = ({ items }) => {
     };
 
     const slideTo = (index: number) => {
-        const xOffset = -index * 310 - index * 24;
+        let widthContent = 290
+        if (window.innerWidth > 768) {
+            widthContent = 310
+        }
+        const xOffset = -index * widthContent - index * 24;
         gsap.to(sliderRef.current, {
             x: xOffset,
             duration: 0.5,
             ease: "power2.out",
         });
     };
+
+    const updateVisibleCount = () => {
+        const width = window.innerWidth;
+        if (width < 640) setVisibleCount(1);
+        else if (width < 1024) setVisibleCount(3);
+        else setVisibleCount(4);
+    };
+
+    useEffect(() => {
+        updateVisibleCount();
+        window.addEventListener("resize", updateVisibleCount);
+        return () => window.removeEventListener("resize", updateVisibleCount);
+    }, []);
 
     return (
         <div>

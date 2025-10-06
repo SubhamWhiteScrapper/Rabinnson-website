@@ -15,6 +15,7 @@ import Partner3 from "@/assets/images/Partners-3.png"
 import Partner4 from "@/assets/images/Partners-4.png"
 import Partner5 from "@/assets/images/Partners-5.png"
 import Partner6 from "@/assets/images/Partners-6.png"
+import { NavLink } from "react-router-dom";
 
 const images = [
     { src: Partner1, alt: "Partner1" },
@@ -58,7 +59,9 @@ export default function Hero() {
                     <Typography noDarkMode color="#fff" size={18} className="mt-[24px] w-full lg:w-[60%]">
                         Our expert digital marketing services drive brand visibility, boost engagement, and maximize conversions with data-driven strategies and innovative solutions.
                     </Typography>
-                    <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
+                    <NavLink to="/contact">
+                        <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
+                    </NavLink>
                 </div>
                 <div className="flex flex-col items-start lg:items-end gap-[12px] pt-[24px] order-1 lg:order-2">
                     <div className="flex items-center">

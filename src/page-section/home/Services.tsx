@@ -1,6 +1,7 @@
 import { useRef, useEffect } from "react";
 import gsap from "gsap";
 import { useTheme } from "@/context/ThemeProvider";
+import { NavLink } from "react-router-dom";
 
 import Icons from "@/components/icon";
 import Tag from "@/components/Tag";
@@ -74,7 +75,9 @@ export default function Services() {
                             From branding to performance marketing, we deliver data-driven solutions that drive engagement, boost conversions, and accelerate growth.
                         </Typography>
                         <div className="flex gap-[8px] cursor-pointer">
-                            <Typography size={16} weight={500} noDarkMode color="#fff">SEE MORE</Typography>
+                            <NavLink to={"/services"}>
+                                <Typography size={16} weight={500} noDarkMode color="#fff">SEE MORE</Typography>
+                            </NavLink>
                             <Icons name="arrowRight" className="w-5" color="#fff" />
                         </div>
                     </div>
