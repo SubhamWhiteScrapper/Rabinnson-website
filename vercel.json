@@ -4,16 +4,9 @@
       "src": "package.json",
       "use": "@vercel/static-build",
       "config": { "distDir": "dist" }
-    },
-    {
-      "src": "documentation/package.json",
-      "use": "@vercel/static-build",
-      "config": { "distDir": "build" }
     }
   ],
   "rewrites": [
-    { "source": "/documentation/(.*)", "destination": "/documentation/build/$1" },
-    { "source": "/documentation", "destination": "/documentation/build/index.html" },
-    { "source": "/(.*)", "destination": "/dist/index.html" }
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
