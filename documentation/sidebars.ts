@@ -14,6 +14,14 @@ const sidebars: SidebarsConfig = {
         'getting-started/project-structure',
       ],
     },
+    {
+      type: 'category',
+      label: 'Layout Structure',
+      items: [
+        'layout-structure/dark-layout',
+        'layout-structure/light-layout',
+      ],
+    },
   ],
 };
 
