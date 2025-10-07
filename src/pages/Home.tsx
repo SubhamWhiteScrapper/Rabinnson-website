@@ -1,8 +1,9 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { TextPlugin } from "gsap/TextPlugin";
 import { useGSAP } from '@gsap/react';
-import React, { Suspense } from "react";
+import React, { useRef, Suspense } from "react";
 
 const Hero = React.lazy(() => import("@/page-section/home/Hero"));
 const AboutUs = React.lazy(() => import("@/page-section/AboutUs"));
@@ -16,19 +17,34 @@ const Testimonials = React.lazy(() => import("@/page-section/Testimonials"));
 gsap.registerPlugin(ScrollTrigger);
 gsap.registerPlugin(TextPlugin);
 gsap.registerPlugin(useGSAP);
+gsap.registerPlugin(ScrollToPlugin);
 
 export default function Home() {
+  const testimonialRef = useRef<HTMLDivElement | null>(null);
+
+  const scrollToTestimonials = () => {
+    if (testimonialRef.current) {
+      gsap.to(window, {
+        duration: 1.2,
+        scrollTo: { y: testimonialRef.current, offsetY: 50 },
+        ease: "power2.inOut",
+      });
+    }
+  };
+
   return (
     <div className="">
       <Suspense>
-        <Hero />
+        <Hero onScrollToTestimonials={scrollToTestimonials} />
         <AboutUs />
         <LatestProject />
         <LogoPartners />
         <Services />
         <Pricing />
         <Faq />
-        <Testimonials />
+        <div ref={testimonialRef}>
+          <Testimonials />
+        </div>
       </Suspense>
     </div>
   )

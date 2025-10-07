@@ -10,8 +10,11 @@ import Avatar3 from '@/assets/images/avatar-3.png';
 import Avatar4 from '@/assets/images/avatar-4.png';
 import Givenchy from '@/assets/images/givenchy.png';
 
+interface HeroProps {
+    onScrollToTestimonials?: () => void;
+}
 
-export default function Hero() {
+export default function Hero({ onScrollToTestimonials }: HeroProps) {
     return (
         <HeroBackground>
             <div className="flex flex-col lg:flex-row justify-between items-start self-stretch gap-[8px]">
@@ -24,7 +27,9 @@ export default function Hero() {
                     <Typography color="#fff" noDarkMode size={18} className="mt-[24px] lg:w-[60%]">
                         Your success is our mission. We create custom digital marketing strategies that increase brand awareness, engagement, and revenue.
                     </Typography>
-                    <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
+                    <NavLink to="/contact">
+                        <Button variant="primary" className="mt-[32px]">GET STARTED</Button>
+                    </NavLink>
                 </div>
                 <div className="flex flex-col items-start lg:items-end gap-[12px] pt-[24px] order-1 lg:order-2">
                     <div className="flex items-center">
@@ -47,7 +52,7 @@ export default function Hero() {
                 </div>
             </div>
             <div className="flex justify-between items-stretch lg:items-end self-stretch mt-[48px] lg:mt-[22px]">
-                <div className="hidden lg:flex justify-between items-center gap-[8px] text-[#070707] dark:text-white cursor-pointer">SCROLL DOWN <Icons name="arrowDown" className="w-5" /></div>
+                <div className="hidden lg:flex justify-between items-center gap-[8px] text-[#070707] dark:text-white cursor-pointer" onClick={onScrollToTestimonials}>SCROLL DOWN <Icons name="arrowDown" className="w-5" /></div>
                 <div className="relative flex flex-col justify-between items-end pt-[56px] lg:pt-0">
                     <div className="hidden absolute left-0 top-[-650%] lg:flex items-center gap-[80px]">
                         <div className="w-[180px]">
