@@ -20,8 +20,22 @@ export default function Home(): ReactNode {
           textAlign: 'center',
         }}
       >
-        <h1>👋 Welcome to {siteConfig.title}</h1>
-        <p>{siteConfig.tagline}</p>
+        <h1>👋 Welcome to Solver Corp Documentation</h1>
+        <h2>Follow us to more info</h2>
+        <div style={{
+          display: 'flex',
+          flexDirection: 'row',
+          justifyContent: 'center',
+          alignItems: 'center',
+          gap: '20px',
+        }}>
+          <a href='https://potarastudio.com/' style={{textDecoration: 'underline', cursor: 'pointer'}}>Website</a>
+          <a href='https://dribbble.com/potarastudio' style={{textDecoration: 'underline', cursor: 'pointer'}}>Dribble</a>
+          <a href='https://ui8.net/potara-studio-cad0c3/products' style={{textDecoration: 'underline', cursor: 'pointer'}}>UI8</a>
+          <a href='https://www.behance.net/potarastudio' style={{textDecoration: 'underline', cursor: 'pointer'}}>Behance</a>
+          <a href='https://www.instagram.com/potarastudio' style={{textDecoration: 'underline', cursor: 'pointer'}}>Instagaram</a>
+          <a href='https://x.com/potarastudioM' style={{textDecoration: 'underline', cursor: 'pointer'}}>Twitter</a>
+        </div>
       </main>
     </Layout>
   );
