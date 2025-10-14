@@ -1,41 +1,30 @@
-# Website
+# ⚛️ Solver Corp React + TypeScript + Vite Project
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+This project is built using **React**, **TypeScript**, and **Vite**, providing a fast, modern, and maintainable development experience.
 
-## Installation
+---
 
-```bash
-yarn
-```
+## 📖 Full Documentation
 
-## Local Development
+For complete setup instructions, project structure details, and advanced configuration, please visit our official documentation:
 
-```bash
-yarn start
-```
+🔗 **[https://documentation-solver-corp-react.vercel.app/](https://documentation-solver-corp-react.vercel.app/)**
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+---
 
-## Build
+## ⚙️ Getting Started
 
-```bash
-yarn build
-```
+### 1️⃣ Install Dependencies
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+Make sure you have **Node.js (v18 or newer)** installed.
 
-## Deployment
-
-Using SSH:
+Then install all dependencies:
 
 ```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
