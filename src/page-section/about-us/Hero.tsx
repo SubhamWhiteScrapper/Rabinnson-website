@@ -4,7 +4,6 @@ import gsap from "gsap";
 import Typography from "@/components/typography";
 import Button from "@/components/button";
 import HeroBackground from "@/components/HeroBackground";
-
 import Avatar1 from '@/assets/images/avatar-1.png';
 import Avatar2 from '@/assets/images/avatar-2.png';
 import Avatar3 from '@/assets/images/avatar-3.png';

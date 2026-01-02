@@ -3,6 +3,12 @@ import { Outlet } from 'react-router-dom'
 
 import RootLayout from '@/layouts/RootLayout';
 import LayoutWithoutFooter from '@/layouts/LayoutWithoutFooter';
+import GenerateIdea from '@/page-section/Generate/GenerateIdea';
+
+import ExpnadBuisness from '@/page-section/Expand/ExpandBuisness';
+import HeroSectionPage from '@/page-section/GrowthPage/HeroSection';
+import { Hero } from '@/page-section/PrivateLimitedPage/HeroPrivate';
+import HeroSection from '@/page-section/startPage/StartPage';
 
 const Home = lazy(() => import('@/pages/Home'));
 const About = lazy(() => import('@/pages/About'));
@@ -27,6 +33,12 @@ export const PublicRoutes = [
             { path: '/services', element: <Services /> },
             { path: '/pricing', element: <Pricing /> },
             { path: '/contact', element: <Contact /> },
+            { path: '/generate', element: <GenerateIdea /> },
+            {path: '/start-business', element: <HeroSection/>},
+            {path: '/grow', element: <HeroSectionPage/>},
+            {path: '/expand-business', element: <ExpnadBuisness/>},
+            {path: '/start/incorporate/private-limited-company-registration', element: <Hero/>}
+
         ]
     },
     {

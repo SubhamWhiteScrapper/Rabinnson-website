@@ -37,7 +37,7 @@ export default function Hero() {
                         </div>
                         <div className="flex flex-col items-start gap-[4px]">
                             <Typography color="#070707" size={20} weight={700}>Live Chat</Typography>
-                            <Typography color="#070707" size={14} weight={400} className="underline">sales@adverza.com</Typography>
+                            <Typography color="#070707" size={14} weight={400} className="underline">startup@rabinnson.com</Typography>
                         </div>
                     </div>
                     <div className="flex items-center gap-[24px]">
@@ -46,7 +46,7 @@ export default function Hero() {
                         </div>
                         <div className="flex flex-col items-start gap-[4px]">
                             <Typography color="#070707" size={20} weight={700}>Visit Us</Typography>
-                            <Typography color="#070707" size={14} weight={400} className="underline">Worldwide 87 adibas</Typography>
+                            <Typography color="#070707" size={14} weight={400} className="underline">startup@rabinnson.com</Typography>
                         </div>
                     </div>
                     <div className="flex items-center gap-[24px]">
@@ -55,7 +55,7 @@ export default function Hero() {
                         </div>
                         <div className="flex flex-col items-start gap-[4px]">
                             <Typography color="#070707" size={20} weight={700}>Call Us</Typography>
-                            <Typography color="#070707" size={14} weight={400} className="underline">+1 234 5678978</Typography>
+                            <Typography color="#070707" size={14} weight={400} className="underline">+91 9030741174</Typography>
                         </div>
                     </div>
                 </div>

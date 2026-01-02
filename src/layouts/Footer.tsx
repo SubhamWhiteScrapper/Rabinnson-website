@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 import Image from "@/components/image";
 import Button from "@/components/button";
 
-import Logo from '@/assets/images/Logo.svg';
+import Logo from '@/assets/images/a.png';
 import XLogo from '@/assets/images/XLogo.svg';
 import InstagramLogo from '@/assets/images/InstagramLogo.svg';
 import LinkedinLogo from '@/assets/images/LinkedinLogo.svg';
@@ -83,7 +83,7 @@ export default function Footer() {
           <div className="flex items-center gap-[8px]">
             <Icons name="copyRight" className="w-5" />
             <div className="text-white font-medium">
-              2025 Adverza, All right reserved
+              2025 Rabinnson Private Limited, All right reserved
             </div>
           </div>
           <div className="flex justify-between items-center gap-[8px] text-white cursor-pointer">CONTACT SUPPORT <Icons name="arrowRight" className="w-5" /></div>

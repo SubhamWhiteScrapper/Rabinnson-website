@@ -8,7 +8,7 @@ import Avatar1 from '@/assets/images/avatar-1.png';
 import Avatar2 from '@/assets/images/avatar-2.png';
 import Avatar3 from '@/assets/images/avatar-3.png';
 import Avatar4 from '@/assets/images/avatar-4.png';
-import Givenchy from '@/assets/images/givenchy.png';
+import Givenchy from '@/assets/images/consysmindlanding.png';
 
 interface HeroProps {
     onScrollToTestimonials?: () => void;
@@ -67,17 +67,17 @@ export default function Hero({ onScrollToTestimonials }: HeroProps) {
                     <NavLink to="/portofolio">
                         <div className="flex justify-between items-center gap-[8px] text-[#070707] text-[14px] dark:text-[#fff] cursor-pointer">SEE OUR PORTFOLIO <Icons name="arrowUpRight" className="w-5" /></div>
                     </NavLink>
-                    <Typography as="div" className="lg:hidden" color="#070707" size={28} weight={500} lineHeight={24}><Typography as="span" color="#8D8D8D" size={28} weight={500} lineHeight={24} noDarkMode >3</Typography>/5</Typography>
+                    <Typography as="div" className="lg:hidden" color="#070707" size={28} weight={500} lineHeight={24}><Typography as="span" color="#8D8D8D" size={28} weight={500} lineHeight={24} noDarkMode >4</Typography>/5</Typography>
                 </div>
                 <div className="flex items-end gap-[24px] w-[50%] md:w-auto">
-                    <Typography as="div" className="hidden lg:inline-block" color="#070707" size={28} weight={500} lineHeight={24}><Typography as="span" color="#8D8D8D" size={28} weight={500} lineHeight={24} noDarkMode >3</Typography>/5</Typography>
+                    <Typography as="div" className="hidden lg:inline-block" color="#070707" size={28} weight={500} lineHeight={24}><Typography as="span" color="#8D8D8D" size={28} weight={500} lineHeight={24} noDarkMode >4</Typography>/5</Typography>
                     <div>
                         <div className="flex justify-between items-start self-stretch">
                             <div>
                                 <Typography color="#8D8D8D" noDarkMode>Product Design</Typography>
-                                <Typography color="#070707" weight={600} className="mt-[4px]">GIVENCHY</Typography>
+                                <Typography color="#070707" weight={600} className="mt-[4px]">CONSYSMIND</Typography>
                             </div>
-                            <Typography color="#070707">24 Feb</Typography>
+                            <Typography color="#070707">1 Jan 2026</Typography>
                         </div>
                         <img src={Givenchy} alt="Givenchy" className="w-full md:w-[270px] rounded mt-[12px]" />
                     </div>

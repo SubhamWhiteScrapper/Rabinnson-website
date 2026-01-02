@@ -3,7 +3,7 @@ import { NavLink } from 'react-router-dom';
 import gsap from "gsap";
 import Image from "@/components/image";
 import Navigation from "./Navigation";
-import Logo from '@/assets/images/Logo.svg';
+import Logo from '@/assets/images/a.png';
 import Switch from "@/components/switch";
 import Icons from "@/components/icon";
 
